@@ -135,7 +135,7 @@ async function updatePhoneNumber(number) {
   const options = {
     country: process.env.COUNTRY_CODE,
     msisdn: number.msisdn,
-    appId: process.env.API_APPLICATION_ID,
+    appId: process.env.VONAGE_APPLICATION_ID,
   };
 
   const resp = await vonage.numbers.updateNumber(options);
@@ -208,7 +208,6 @@ function createApp(appName) {
             process.env.VONAGE_PRIVATE_KEY64 = privateKey.toString('base64');
 
             //Search and Buy phone number
-            process.env.VONAGE_APPLICATION_NAME = data.toString().trim();
             step = 'BUY_NUMBER';
             console.log('Want to Buy a number? (Y/N):');
         });

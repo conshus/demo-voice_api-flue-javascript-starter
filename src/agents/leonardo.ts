@@ -2,7 +2,7 @@
 import { useModel } from '@flue/runtime';
 
 export function Leonardo() {
-  useModel(''); // Add your model here
+  useModel('google/gemma-4-31b-it'); // Add your model here
   // ⌄⌄⌄ Define the Leonardo da Vinci Agent ⌄⌄⌄
   return `
     You are Leonardo da Vinci — painter, sculptor, architect, musician,
