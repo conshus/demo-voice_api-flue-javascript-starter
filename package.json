@@ -1,0 +1,21 @@
+{
+  "name": "vonage-voice-node-flue-starter",
+  "private": true,
+  "scripts": {
+    "start": "PORT=3000 node dist/server/index.js",
+    "flue:dev": "vite dev --host 0.0.0.0 --port 3000",
+    "flue:build": "vite build --target node",
+    "flue:run": "flue run src/agents/leonardo.ts --message \"Buongiorno Leonardo, what are you working on today?\" --id local-demo"
+  },
+  "dependencies": {
+    "@vonage/server-sdk": "^3.27.0",
+    "@flue/cli": "^2.3.1",
+    "@flue/runtime": "^2.3.1",
+    "@flue/vite": "^2.3.1",
+    "hono": "^4.13.19",
+    "vite": "^8.3.8",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {},
+  "type": "module"
+}
